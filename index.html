@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Personal portfolio of Vijaya Durga Panem, a Computer Science student at RGUKT Nuzvid.">
+
+    <title>Vijaya Durga Panem | Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header id="top">
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a class="logo" href="#home">VD<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="theme-toggle" type="button"
+                aria-label="Toggle theme">☾</button>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p id="greeting">Hello!</p>
+
+                <h1>I'm <span>Vijaya Durga Panem</span></h1>
+
+                <h2>Computer Science Student & Creative Learner</h2>
+
+                <p>
+                    Exploring technology, designing ideas, and building
+                    meaningful solutions through code.
+                </p>
+
+                <a class="btn" href="#projects">Explore My Work</a>
+
+                <a class="text-link" href="#contact">Let's Connect</a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img src="images/profile.jpg"
+                    alt="Profile photograph of Vijaya Durga Panem"
+                    onerror="this.style.display='none'">
+
+                <div class="image-placeholder">VD</div>
+
+            </div>
+
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+
+            <p class="section-label">GET TO KNOW ME</p>
+
+            <h2>About Me</h2>
+
+            <p>
+                I am a second-year Computer Science and Engineering student
+                at Rajiv Gandhi University of Knowledge Technologies,
+                Nuzvid. I enjoy exploring new technologies, designing
+                creative ideas, and learning by building practical projects.
+            </p>
+
+            <p>
+                My interests include web development, artificial
+                intelligence, problem-solving, hackathons, and technology
+                that addresses real-world challenges.
+            </p>
+
+            <h3>Beyond Academics</h3>
+
+            <ul>
+                <li>Creative designing and visual storytelling</li>
+                <li>Exploring emerging technologies</li>
+                <li>Participating in collaborative projects and hackathons</li>
+            </ul>
+
+            <h3>My Learning Approach</h3>
+
+            <ol>
+                <li>Understand a concept through simple examples.</li>
+                <li>Practise by writing code and solving problems.</li>
+                <li>Apply the knowledge through practical projects.</li>
+            </ol>
+
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+
+            <p class="section-label">MY ACADEMIC JOURNEY</p>
+
+            <h2>Education</h2>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Qualification</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>B.Tech - CSE</td>
+                            <td>RGUKT Nuzvid</td>
+                            <td>2025–2029</td>
+                        </tr>
+
+                        <tr>
+                            <td>Pre-University Course</td>
+                            <td>RGUKT Nuzvid</td>
+                            <td>2023–2025</td>
+                        </tr>
+
+                        <tr>
+                            <td>SSC</td>
+                            <td>MTMC High School</td>
+                            <td>2022–2023</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+
+            <p class="section-label">WHAT I'M LEARNING</p>
+
+            <h2>Technical Skills</h2>
+
+            <p>My current learning and practice areas:</p>
+
+            <div id="skills-container" class="skills-grid"></div>
+
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+
+            <p class="section-label">WHAT I'M BUILDING</p>
+
+            <h2>Featured Projects</h2>
+
+            <div id="projects-container" class="projects-grid"></div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+
+            <p class="section-label">LET'S TALK</p>
+
+            <h2>Get In Touch</h2>
+
+            <p>
+                Have an idea or opportunity to discuss?
+                Send me a message.
+            </p>
+
+            <form id="contact-form" novalidate>
+
+                <label for="name">Your Name</label>
+
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your name">
+
+                <small id="name-error" class="error"></small>
+
+
+                <label for="email">Email Address</label>
+
+                <input type="email" id="email" name="email"
+                    placeholder="Enter your email">
+
+                <small id="email-error" class="error"></small>
+
+
+                <label for="message">Your Message</label>
+
+                <textarea id="message" name="message" rows="5"
+                    placeholder="Write your message..."></textarea>
+
+                <small id="message-error" class="error"></small>
+
+
+                <button type="submit" class="btn">Send Message</button>
+
+                <p id="form-status" role="status"></p>
+
+            </form>
+
+            <!-- Contact Links -->
+            <div class="contact-links">
+
+                <a href="mailto:vijayadurgapanem76@gmail.com">
+                    Email
+                </a>
+
+                <a href="https://github.com/vijayadurga76"
+                    target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <span>LinkedIn profile coming soon</span>
+
+            </div>
+
+        </section>
+
+        <!-- Embedded Content -->
+        <section id="more" class="section">
+
+            <p class="section-label">EXPLORE</p>
+
+            <h2>Explore My University</h2>
+
+            <p>
+                Learn more about Rajiv Gandhi University of Knowledge
+                Technologies through its official website.
+            </p>
+
+            <iframe
+                src="https://www.rgukt.in/"
+                title="RGUKT official website"
+                width="100%"
+                height="350"
+                loading="lazy">
+            </iframe>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>Designed and built by Vijaya Durga Panem.</p>
+
+        <p>
+            © <span id="current-year"></span>
+            All rights reserved.
+        </p>
+
+        <a href="#top">Back to Top ↑</a>
+
+    </footer>
+
+</body>
+
+</html>

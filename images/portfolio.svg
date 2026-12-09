@@ -1,0 +1,19 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#F0EFFF"/>
+  <circle cx="670" cy="80" r="115" fill="#DFDCFF"/>
+  <circle cx="110" cy="390" r="135" fill="#E2E0FF"/>
+  <rect x="190" y="75" width="420" height="285" rx="16" fill="#24243A"/>
+  <rect x="205" y="90" width="390" height="255" rx="9" fill="#FFFFFF"/>
+  <rect x="205" y="90" width="390" height="35" rx="9" fill="#EAE9FF"/>
+  <circle cx="225" cy="107" r="5" fill="#C47C62"/>
+  <circle cx="243" cy="107" r="5" fill="#E5C16C"/>
+  <circle cx="261" cy="107" r="5" fill="#6EAA88"/>
+  <rect x="235" y="155" width="120" height="12" rx="6" fill="#6C63FF"/>
+  <rect x="235" y="180" width="210" height="9" rx="4" fill="#D8D8E5"/>
+  <rect x="235" y="200" width="175" height="9" rx="4" fill="#D8D8E5"/>
+  <rect x="235" y="240" width="135" height="65" rx="8" fill="#EAE9FF"/>
+  <rect x="390" y="240" width="175" height="65" rx="8" fill="#E5F3EB"/>
+  <rect x="335" y="360" width="130" height="14" rx="5" fill="#24243A"/>
+  <text x="400" y="420" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="#24243A">MY DIGITAL PORTFOLIO</text>
+</svg>
