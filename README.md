@@ -13,10 +13,6 @@ This repository contains my personal portfolio website, created as part of my We
 
 The website showcases my academic background, technical skills, projects, interests, and contact information.
 
-## Website Preview
-
-![Portfolio Website Screenshot](portfolio-screenshot.png)
-
 ## Features
 
 - Personal introduction with a dynamic greeting.
@@ -42,17 +38,12 @@ The website showcases my academic background, technical skills, projects, intere
 
 ```text
 Portfolio/
-│
 ├── index.html
 ├── README.md
-├── portfolio-screenshot.png
-│
 ├── css/
 │   └── style.css
-│
 ├── js/
 │   └── script.js
-│
 └── images/
     ├── innovexia.svg
     ├── sahaya.svg
