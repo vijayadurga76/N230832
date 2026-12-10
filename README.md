@@ -1,4 +1,3 @@
-
 # Personal Portfolio Website
 
 ## About Me
@@ -6,25 +5,28 @@
 **Name:** Vijaya Durga Panem  
 **College ID:** N230832  
 **Department:** Computer Science and Engineering  
-**Institution:** RGUKT Nuzvid  
+**Institution:** Rajiv Gandhi University of Knowledge Technologies, Nuzvid  
 **Expected Graduation:** 2029
 
-This repository contains my personal portfolio website, created as part of my Web Technologies laboratory assignment.
+This is my personal portfolio website, developed as part of my Web Technologies laboratory assignment. It showcases my academic background, technical skills, projects, interests, and learning journey.
 
-The website showcases my academic background, technical skills, projects, interests, and contact information.
+## Live Website
+
+[Visit My Portfolio](https://n230832.netlify.app/)
 
 ## Features
 
-- Personal introduction with a dynamic greeting.
+- Personal introduction with a dynamic time-based greeting.
 - About Me section with interests and hobbies.
-- Education details in a structured table.
+- Education details displayed in a structured table.
 - Technical skills generated dynamically using JavaScript.
-- Project cards with illustrations and links.
+- Project cards with illustrations and descriptions.
 - Contact form with JavaScript validation.
 - Dark and light theme toggle.
 - Responsive layout for different screen sizes.
 - Dynamic copyright year.
 - Back-to-top button.
+- Welcome message for visitors.
 
 ## Technologies Used
 
@@ -33,6 +35,7 @@ The website showcases my academic background, technical skills, projects, intere
 - JavaScript
 - Git
 - GitHub
+- Netlify
 
 ## Project Structure
 
@@ -54,7 +57,7 @@ Portfolio/
 
 ### 1. Innovexia
 
-AI-powered bid compliance verification platform developed for Smart India Hackathon 2026, Problem Statement 26100.
+An AI-powered bid compliance verification platform developed for Smart India Hackathon 2026, Problem Statement 26100.
 
 ### 2. Sahaya
 
@@ -62,9 +65,9 @@ A project currently in development for the Godavari Pushkaralu Hackathon.
 
 ### 3. Personal Portfolio
 
-A personal website showcasing my education, skills, projects, and learning journey.
+A responsive personal website showcasing my education, skills, projects, and learning journey.
 
-## How to Run
+## How to Run Locally
 
 1. Clone this repository.
 2. Open the project folder in Visual Studio Code.
@@ -74,7 +77,7 @@ A personal website showcasing my education, skills, projects, and learning journ
 
 **Email:** vijayadurgapanem76@gmail.com
 
-**GitHub:** https://github.com/vijayadurga76
+**GitHub:** [vijayadurga76](https://github.com/vijayadurga76)
 
 **LinkedIn:** Coming soon
 

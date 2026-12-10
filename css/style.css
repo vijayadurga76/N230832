@@ -35,8 +35,20 @@ a {
     color: inherit;
 }
 
-button, input, textarea {
+button,
+input,
+textarea {
     font: inherit;
+}
+
+/* Keyboard accessibility */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 3px;
 }
 
 /* Navigation */
@@ -235,7 +247,8 @@ header {
     margin-bottom: 14px;
 }
 
-.section ul {
+.section ul,
+.section ol {
     padding-left: 22px;
     color: var(--muted);
 }
@@ -256,7 +269,15 @@ table {
     min-width: 520px;
 }
 
-th, td {
+caption {
+    padding: 14px;
+    color: var(--muted);
+    font-weight: 600;
+    text-align: left;
+}
+
+th,
+td {
     padding: 15px 18px;
     text-align: left;
     border-bottom: 1px solid var(--border);
@@ -452,6 +473,14 @@ footer a {
     color: white;
     cursor: pointer;
     box-shadow: var(--shadow);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+#back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
 }
 
 /* Dark theme */

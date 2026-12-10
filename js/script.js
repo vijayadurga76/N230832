@@ -13,6 +13,22 @@ if (greeting) {
     }
 }
 
+// Profile image fallback
+const profileImage = document.getElementById("profile-image");
+const imagePlaceholder = document.querySelector(".image-placeholder");
+
+if (profileImage && imagePlaceholder) {
+    profileImage.addEventListener("error", () => {
+        profileImage.style.display = "none";
+        imagePlaceholder.style.display = "flex";
+    });
+
+    if (profileImage.complete && profileImage.naturalWidth === 0) {
+        profileImage.style.display = "none";
+        imagePlaceholder.style.display = "flex";
+    }
+}
+
 // 2. Dynamic footer year
 const currentYear = document.getElementById("current-year");
 
